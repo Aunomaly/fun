@@ -1,0 +1,13 @@
+{
+  "name": "fun",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev:hub": "pnpm --filter @fun/hub dev",
+    "dev:stickers": "pnpm --filter @fun/stickers dev",
+    "build": "pnpm -r --filter=./apps/* build",
+    "lint": "pnpm -r --filter=./apps/* lint"
+  }
+}
